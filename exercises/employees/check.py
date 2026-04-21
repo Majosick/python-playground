@@ -1,4 +1,4 @@
-from Employees.Employee import Employee
+from employees.Employee import Employee
 
 if __name__ == '__main__':
     emp1 = Employee("mark", 10000, "product_owner")
